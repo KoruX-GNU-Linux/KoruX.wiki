@@ -1,6 +1,6 @@
-
-<img width="457" height="300" alt="welcome" src="https://github.com/user-attachments/assets/30fbb5a4-78b2-45db-8fab-d7bec3f430e7" />
-
+<p align="center">
+  <img width="256" height="256" alt="korux-logo" src="https://github.com/user-attachments/assets/dd91bb25-6b91-4327-8797-00d7026e0b27" />
+</p>
 
 KoruX is a home operating system based on Debian, designed for developers who
 also appreciate entertainment. It features a preconfigured minimalist XFCE

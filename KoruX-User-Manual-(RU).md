@@ -32,7 +32,7 @@ $ sudo make build
 # Установка KoruX
 Установка операционной системы KoruX выполняется с помощью установщика Calamares. В live-режиме на рабочем столе есть значок (ярлык) установщика:
 
-<img width="340" height="200" alt="calamares-example" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
+<img width="340" height="200" alt="calamares-with-korux" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
 
 # Тестирование среды KoruX
 
@@ -69,7 +69,7 @@ All tests passed.
   разрабатывать этот дистрибутив.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="grub-example" width="400">
+  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="grub-with-flupi" width="400">
   <img src="https://github.com/user-attachments/assets/b9bd85c3-0375-46e1-918f-8f89750a82aa" alt="flupi" width="400">
 </p>
 

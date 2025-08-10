@@ -1,9 +1,3 @@
-Topics:
-* live-build (lb) general theory
-* live-build (lb) configuration
-* Project structure
-* How images are built in Debian
-
 Documentation:
 https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html
 
@@ -28,7 +22,7 @@ install it on your computer. The installation process from a Live image is
 usually very similar to the standard installation process for the distribution.
 
 
---- live-build (lb) configuration
+# live-build (lb) configuration
 $ /usr/bin/lb config \
   --distribution bookworm \
   --debian-installer live \
@@ -55,7 +49,7 @@ firmware) in `/etc/apt/sources.list`.
 base system.
 
 
---- Project structure
+# Project structure
 After starting the configuration, the project will contain the following files.
 Breakdown:
 
@@ -143,7 +137,7 @@ Source configuration files for creating the source code of the image:
 - (f) source
 
 
---- How images are built in Debian
+# How images are built in Debian
 For example, the `debian-live-12.9.0-amd64-xfce.iso` image from
 https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/
 

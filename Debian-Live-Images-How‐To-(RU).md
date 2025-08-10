@@ -1,14 +1,8 @@
-Темы:
-* live-build (lb) общая теория
-* live-build (lb) конфигурация
-* Структура проекта
-* Как собирают образа в Debian
-
 Документация:
 https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html
 
 
---- live-build (lb) общая теория
+# live-build (lb) общая теория
 `live-build` — это инструмент, используемый для создания Live-образов в Debian.
 
 Live-образ — это версия операционной системы, которая загружается прямо с
@@ -29,33 +23,61 @@ Live-образ — это версия операционной системы,
 похож на стандартный установочный процесс для дистрибутива.
 
 
---- live-build (lb) конфигурация
-$ /usr/bin/lb config \
-	--distribution bookworm \
-	--debian-installer live \
-	--debian-installer-distribution bookworm \
+# live-build (lb) конфигурация
+```
+#!/bin/sh
+
+set -e
+
+lb config noauto \
+	--updates "false" \
+	--security "false" \
+	--architecture "amd64" \
+	--cache-packages "false" \
+	--distribution "bookworm" \
+	--mirror-binary "http://deb.debian.org/debian/" \
+	--mirror-bootstrap "http://deb.debian.org/debian/" \
 	--archive-areas "main contrib non-free non-free-firmware" \
-	--debootstrap-options "--variant=minbase"
+	--image-name "rename-it" \
+	--iso-application "KoruX" \
+	--iso-publisher "KoruX GNU/Linux" \
+	--iso-volume "KoruX 0.01 Xfce amd64" \
+	--bootloaders "grub-pc grub-efi" \
+	--bootappend-live "boot=live components quiet username=user hostname=live-korux" \
+	"${@}"
+```
+Эта команда настраивает окружение для создания Live-образа Debian с помощью инструмента ```live-build```. Краткое пояснение:
 
-Эта команда настраивает окружение для создания живого образа (live image) Debian
-с помощью инструмента `live-build`. Краткий разбор:
+```--updates "false"```: Не подключать обновления из репозитория updates.
 
---distribution bookworm: Указывает, что целью является версия Debian с кодовым
-именем bookworm.
+```--security "false"```: Не подключать обновления безопасности.
 
---debian-installer live: Включает установщик Debian в живой образ.
+```--architecture "amd64"```: Указывает архитектуру для live-образа (здесь amd64).
 
---debian-installer-distribution bookworm: Указывает, что установщик должен
-использовать дистрибуцию bookworm.
+```--cache-packages "false"```: Не кэшировать загружаемые пакеты.
 
---archive-areas "main non-free-firmware": Определяет, какие архивные секции
-пакетов будут включены (основные и несвободные прошивки) в `/etc/apt/sources.list`.
+```--distribution "bookworm"```: Указывает используемый выпуск Debian (здесь bookworm).
 
---debootstrap-options "--variant=minbase": Использует debootstrap для создания
-минимальной базовой системы.
+```--mirror-binary "http://deb.debian.org/debian/"```: Задаёт зеркало для бинарных пакетов.
+
+```--mirror-bootstrap "http://deb.debian.org/debian/"```: Задаёт зеркало для пакетов начальной установки (bootstrap).
+
+```--archive-areas "main contrib non-free non-free-firmware"```: Определяет, какие разделы архива пакетов включать.
+
+```--image-name "rename-it"```: Имя выходного образа.
+
+```--iso-application "KoruX"```: Имя приложения в метаданных ISO.
+
+```--iso-publisher "KoruX GNU/Linux"```: Издатель в метаданных ISO.
+
+```--iso-volume "KoruX 0.01 Xfce amd64"```: Идентификатор тома (volume ID) ISO.
+
+```--bootloaders "grub-pc grub-efi"```: Какие загрузчики включать (GRUB для BIOS и EFI).
+
+```--bootappend-live "boot=live components quiet username=user hostname=live-korux"```: Дополнительные параметры загрузки для live-системы.
 
 
---- Структура проекта
+# Структура проекта
 После запуска конфигурации в проекте появятся файлы, разбор:
 
 Временные файлы и каталоги (логи, промежуточные результаты и т.д), необходимые
@@ -144,14 +166,16 @@ chroot-среде. Это значит, что они влияют на сист
 - (f) source
 
 
---- Как собирают образа в Debian
+# Как собирают образа в Debian
 Например, образ `debian-live-12.9.0-amd64-xfce.iso` с
 https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/
 
 Видно, что автор сборки использует сценарий `rebuild.sh` с
 https://salsa.debian.org/live-team/live-build
 
+```
 $ git clone https://salsa.debian.org/live-team/live-build
 $ cd test
 $ ./rebuild.sh --configuration xfce --debian-version bookworm
+```
 В текущей директории будет начата сборка ISO образа.

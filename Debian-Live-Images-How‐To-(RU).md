@@ -166,7 +166,7 @@ chroot-среде. Это значит, что они влияют на сист
 - (f) source
 
 
-# Как собирают образа в Debian
+# Как в Debian собирают образы
 Например, образ `debian-live-12.9.0-amd64-xfce.iso` с
 https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/
 

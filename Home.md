@@ -12,13 +12,13 @@ compatibility with traditional BIOS-based computers.
 
 See README.md on https://github.com/KoruX-GNU-Linux for details.
 
-## Description
+## Debian Live Images How‐To
 
 Languages:</br>
 * [ENGLISH](https://github.com/KoruX-GNU-Linux/KoruX/wiki/KoruX-User-Manual-(EN))</br>
 * [RUSSIAN](https://github.com/KoruX-GNU-Linux/KoruX/wiki/KoruX-User-Manual-(RU))
 
-## Notes
+## KoruX User Manual
 
 Languages:</br>
 * [ENGLISH](https://github.com/KoruX-GNU-Linux/KoruX/wiki/Debian-Live-Images-How%E2%80%90To-(EN))</br>

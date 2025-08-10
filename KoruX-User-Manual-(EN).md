@@ -33,7 +33,7 @@ Password: `live`
 
 The KoruX operating system is installed using the Calamares installer. In live mode, there is an installer icon (shortcut) on the desktop:
 
-<img width="340" height="200" alt="calamares-example" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
+<img width="340" height="200" alt="calamares-with-korux" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
 
 # Testing the KoruX environment
 
@@ -69,7 +69,7 @@ All tests passed.
   distribution.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="grub-example" width="400">
+  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="grub-with-flupi" width="400">
   <img src="https://github.com/user-attachments/assets/b9bd85c3-0375-46e1-918f-8f89750a82aa" alt="flupi" width="400">
 </p>
 

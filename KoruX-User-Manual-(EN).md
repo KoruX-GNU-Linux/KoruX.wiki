@@ -63,7 +63,7 @@ All tests passed.
   distribution.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="Screenshot_2025-08-10_21-38-49" width="400">
+  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="grub-example" width="400">
   <img src="https://github.com/user-attachments/assets/b9bd85c3-0375-46e1-918f-8f89750a82aa" alt="flupi" width="400">
 </p>
 

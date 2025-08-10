@@ -29,6 +29,12 @@ Password: `live`
 - <strong>Init System:</strong> ```systemd```
 - <strong>Based on:</strong> ```Debian (Bookworm)```
 
+# KoruX Installation
+
+The KoruX operating system is installed using the Calamares installer. In live mode, there is an installer icon (shortcut) on the desktop:
+
+<img width="340" height="200" alt="calamares-example" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
+
 # Testing the KoruX environment
 
 After installing the KoruX system:

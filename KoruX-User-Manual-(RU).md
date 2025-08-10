@@ -29,6 +29,11 @@ $ sudo make build
 - <strong>Система Инициализации:</strong> ```systemd```
 - <strong>Основано на:</strong> ```Debian (Bookworm)```
 
+# Установка KoruX
+Установка операционной системы KoruX выполняется с помощью установщика Calamares. В live-режиме на рабочем столе есть значок (ярлык) установщика:
+
+<img width="340" height="200" alt="calamares-example" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
+
 # Тестирование среды KoruX
 
 После установки системы KoruX:

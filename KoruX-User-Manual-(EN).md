@@ -62,6 +62,11 @@ All tests passed.
   notice a [cat](https://github.com/KoruX-GNU-Linux/KoruX/blob/master/flupi.jpg)
   — this is a reference to my pet, Flupi, who helped me develop this distribution.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="Screenshot_2025-08-10_21-38-49" width="400">
+  <img src="https://github.com/user-attachments/assets/b9bd85c3-0375-46e1-918f-8f89750a82aa" alt="flupi" width="400">
+</p>
+
 * The default GRUB configuration includes custom kernel parameters for
   improved system behavior and debugging. The options `net.ifnames=0` and
   `biosdevname=0` ensure traditional network interface naming (like eth0) for

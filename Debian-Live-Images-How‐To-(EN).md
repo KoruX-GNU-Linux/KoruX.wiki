@@ -8,7 +8,7 @@ Documentation:
 https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html
 
 
---- live-build (lb) general theory
+# live-build (lb) general theory
 `live-build` is a tool used for creating Live images in Debian.
 
 A Live image is a version of the operating system that loads directly from a

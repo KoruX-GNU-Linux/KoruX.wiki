@@ -101,32 +101,32 @@ image (Live CD/USB) will be built using `lb`:
 
 Configuration for APT, such as preference files, package sources, APT
 priorities, etc.:
-- (d) apt
+- (d) config/apt
 
 Personal repositories, mirrors, or just sets of deb-packages that can be used
 without accessing external repositories:
-- (d) archives
+- (d) config/archives
 
 Configurations for bootloaders, such as GRUB:
-- (d) bootloaders
+- (d) config/bootloaders
 
 Configuration of the Debian installer if it is included in the image:
-- (d) debian-installer
+- (d) config/debian-installer
 
 Scripts that are executed at various stages of the build process:
-- (d) hooks
+- (d) config/hooks
 
 Hooks in this directory are executed in the live system, that is, after the
 system has booted in live mode. This can be useful for configurations that
 should only be applied in live mode and are not required in the installed
 system.
-  - (d) live
+  - (d) config/hooks/live
 
 Hooks in this directory are executed during the image build, most often in the
 chroot environment. This means they affect the system that will be packaged into
 the image, and their changes will be present both in the live system and in the
 installed system if the image is used for installation.
-  - (d) normal
+  - (d) config/hooks/normal
 
 Sequence of hook execution:
 You can use numerical prefixes in the filenames of hooks to specify the order in
@@ -134,36 +134,41 @@ which they are executed. For example, `0010-setup.hook.chroot`,
 `0020-install-packages.hook.chroot`, etc. If multiple hooks have the same
 numerical prefix, they will be executed in alphabetical order of their names.
 
-Additional files to be included in the image. Divided into subcategories:
-- (d) includes
+Additional files to be included in the image are placed in the ```config/includes.*``` subdirectories:
+
+Files are copied into the chroot after packages are installed and override files provided by packages:
+- (d) config/includes.chroot_after_packages
+
+Files are copied into the chroot before packages are installed and may be overwritten by packages:
+- (d) config/includes.chroot_before_packages
 
 Lists of packages to be installed in the image. For example, `live.list.chroot`
 contains packages for the live system:
-- (d) package-lists
+- (d) config/package-lists
 
 Directory for adding local deb packages that need to be installed:
-- (d) packages
+- (d) config/packages
 
 Preseed files for automatic configuration of the Debian installer:
-- (d) preseed
+- (d) config/preseed
 
 Settings and files for the root filesystem:
-- (d) rootfs
+- (d) config/rootfs
 
 Settings related to the final binary image, such as bootloader parameters:
-- (f) binary
+- (f) config/binary
 
 Parameters and scripts used in the initial stage of creating the base system:
-- (f) bootstrap
+- (f) config/bootstrap
 
 Settings and scripts applied in the chroot environment during the build:
-- (f) chroot
+- (f) config/chroot
 
 General settings for all stages of the build:
-- (f) common
+- (f) config/common
 
 Source configuration files for creating the source code of the image:
-- (f) source
+- (f) config/source
 
 
 # How images are built in Debian

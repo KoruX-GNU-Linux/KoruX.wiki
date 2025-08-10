@@ -24,31 +24,58 @@ usually very similar to the standard installation process for the distribution.
 
 # live-build (lb) configuration
 ```
-$ /usr/bin/lb config \
-  --distribution bookworm \
-  --debian-installer live \
-  --debian-installer-distribution bookworm \
-  --archive-areas "main contrib non-free non-free-firmware" \
-  --debootstrap-options "--variant=minbase"
+#!/bin/sh
+
+set -e
+
+lb config noauto \
+	--updates "false" \
+	--security "false" \
+	--architecture "amd64" \
+	--cache-packages "false" \
+	--distribution "bookworm" \
+	--mirror-binary "http://deb.debian.org/debian/" \
+	--mirror-bootstrap "http://deb.debian.org/debian/" \
+	--archive-areas "main contrib non-free non-free-firmware" \
+	--image-name "rename-it" \
+	--iso-application "KoruX" \
+	--iso-publisher "KoruX GNU/Linux" \
+	--iso-volume "KoruX 0.01 Xfce amd64" \
+	--bootloaders "grub-pc grub-efi" \
+	--bootappend-live "boot=live components quiet username=user hostname=live-korux" \
+	"${@}"
 ```
 
 This command sets up the environment for creating a Debian live image using the
 `live-build` tool. A brief breakdown:
 
-```--distribution bookworm```: Specifies that the target is the Debian version with
-the codename bookworm.
+```--updates "false"```: Do not include updates from the updates repository.
 
-```--debian-installer live```: Includes the Debian installer in the live image.
+```--security "false"```: Do not include security updates.
 
-```--debian-installer-distribution bookworm```: Indicates that the installer should
-use the bookworm distribution.
+```--architecture "amd64"```: Specifies the architecture for the live image (amd64 in this case).
 
-```--archive-areas "main contrib non-free non-free-firmware"```: Defines which package
-archive sections will be included (main, contrib, non-free, and non-free
-firmware) in `/etc/apt/sources.list`.
+```--cache-packages "false"```: Do not cache downloaded packages.
 
-```--debootstrap-options "--variant=minbase"```: Uses debootstrap to create a minimal
-base system.
+```--distribution "bookworm"```: Specifies the Debian distribution to use (bookworm in this case).
+
+```--mirror-binary "http://deb.debian.org/debian/"```: Specifies the mirror for binary packages.
+
+```--mirror-bootstrap "http://deb.debian.org/debian/"```: Specifies the mirror for bootstrap packages.
+
+```--archive-areas "main contrib non-free non-free-firmware"```: Specifies which package archive sections to include.
+
+```--image-name "rename-it"```: Specifies the name of the output image.
+
+```--iso-application "KoruX"```: Specifies the name of the application for the ISO.
+
+```--iso-publisher "KoruX GNU/Linux"```: Specifies the publisher for the ISO.
+
+```--iso-volume "KoruX 0.01 Xfce amd64"```: Specifies the volume ID for the ISO.
+
+```--bootloaders "grub-pc grub-efi"```: Specifies the bootloaders to include (GRUB for PC and EFI).
+
+```--bootappend-live "boot=live components quiet username=user hostname=live-korux"```: Specifies additional boot parameters for the live system.
 
 
 # Project structure

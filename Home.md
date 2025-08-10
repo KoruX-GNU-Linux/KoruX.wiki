@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="256" height="256" alt="korux-logo" src="https://github.com/user-attachments/assets/dd91bb25-6b91-4327-8797-00d7026e0b27" />
+<img width="457" height="300" alt="welcome" src="https://github.com/user-attachments/assets/c85ae195-ee85-466e-8c59-6e8fc5990c30" />
 </p>
 
 KoruX is a home operating system based on Debian, designed for developers who

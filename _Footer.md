@@ -1,2 +1,2 @@
-⬆ [Top](url)
-📌 [Wiki Home](url)
+⬆ [Top](url)</br>
+📌 [Wiki Home](url)</br>

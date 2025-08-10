@@ -23,29 +23,31 @@ usually very similar to the standard installation process for the distribution.
 
 
 # live-build (lb) configuration
+```
 $ /usr/bin/lb config \
   --distribution bookworm \
   --debian-installer live \
   --debian-installer-distribution bookworm \
   --archive-areas "main contrib non-free non-free-firmware" \
   --debootstrap-options "--variant=minbase"
+```
 
 This command sets up the environment for creating a Debian live image using the
 `live-build` tool. A brief breakdown:
 
---distribution bookworm: Specifies that the target is the Debian version with
+```--distribution bookworm```: Specifies that the target is the Debian version with
 the codename bookworm.
 
---debian-installer live: Includes the Debian installer in the live image.
+```--debian-installer live```: Includes the Debian installer in the live image.
 
---debian-installer-distribution bookworm: Indicates that the installer should
+```--debian-installer-distribution bookworm```: Indicates that the installer should
 use the bookworm distribution.
 
---archive-areas "main contrib non-free non-free-firmware": Defines which package
+```--archive-areas "main contrib non-free non-free-firmware"```: Defines which package
 archive sections will be included (main, contrib, non-free, and non-free
 firmware) in `/etc/apt/sources.list`.
 
---debootstrap-options "--variant=minbase": Uses debootstrap to create a minimal
+```--debootstrap-options "--variant=minbase"```: Uses debootstrap to create a minimal
 base system.
 
 
@@ -144,7 +146,9 @@ https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/
 It is evident that the author of the build uses the script `rebuild.sh` from
 https://salsa.debian.org/live-team/live-build
 
+```
 $ git clone https://salsa.debian.org/live-team/live-build
 $ cd test
 $ ./rebuild.sh --configuration xfce --debian-version bookworm
+```
 The ISO image build will begin in the current directory.

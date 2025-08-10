@@ -1,5 +1,3 @@
-# KoruX
-
 KoruX is a home operating system based on Debian, designed for developers who
 also appreciate entertainment. It features a preconfigured minimalist XFCE
 desktop, a curated collection of development tools, and built-in classic games.

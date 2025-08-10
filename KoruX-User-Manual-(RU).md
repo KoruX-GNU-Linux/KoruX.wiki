@@ -12,8 +12,8 @@ $ sudo make build
 
 # Вход в live режиме
 
-Логин: `user`</br>
-Пароль: `live`
+* Логин: `user`
+* Пароль: `live`
 
 # Описание среды KoruX
 

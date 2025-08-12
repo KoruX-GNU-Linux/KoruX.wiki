@@ -136,6 +136,6 @@ All tests passed.
 
 * Pre-configured installation scripts for classic games like Diablo, Heroes 3, and
   the Quake series are available in `/opt/game-ports`. Users can easily install
-  these games by running the provided `install.sh` scripts, which handle secure
-  downloading and setup automatically. This streamlines game installation and
-  avoids the need for manual configuration.
+  these games by running the provided `install.sh` script in each game’s directory,
+  which handles secure downloading and setup automatically. This streamlines game
+  installation and avoids the need for manual configuration.

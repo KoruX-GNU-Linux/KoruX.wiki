@@ -139,3 +139,10 @@ All tests passed.
   these games by running the provided `install.sh` script in each game’s directory,
   which handles secure downloading and setup automatically. This streamlines game
   installation and avoids the need for manual configuration.
+
+* By default, popularity-contest is enabled (`PARTICIPATE="yes"` in
+  `/etc/popularity-contest.conf`) — an anonymous collection of statistics about
+  installed and used packages. It periodically sends aggregated data to the
+  project’s server, helping improve prioritization of mirrors, packages, and
+  dependencies. It does not collect personal data; you can disable it by editing
+  the config or removing the popularity-contest package.

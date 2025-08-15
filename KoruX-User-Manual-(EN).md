@@ -144,5 +144,5 @@ All tests passed.
   `/etc/popularity-contest.conf`) — an anonymous collection of statistics about
   installed and used packages. It periodically sends aggregated data to the
   project’s server, helping improve prioritization of mirrors, packages, and
-  dependencies. It does not collect personal data; you can disable it by editing
-  the config or removing the popularity-contest package.
+  dependencies. No personal data is collected; it can be disabled by editing
+  the configuration or by removing the popularity-contest package.

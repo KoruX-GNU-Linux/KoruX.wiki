@@ -82,10 +82,9 @@ All tests passed.
   Together, these parameters provide a more predictable environment and enhanced
   diagnostics, especially valuable for developers and advanced users.
 
-* The `how-can-i-help.service` runs at startup and creates helpful files in the
-  user’s home directory with suggestions for contributing to Debian development.
-  Files provide both general and newcomer-focused guidance, with restricted
-  permissions for privacy, giving contributors immediate, actionable tips.
+* The `qa.service` starts at system boot and creates helpful files in the user’s
+  home directory with recommendations for contributing to Debian’s development.
+  The files include both general advice and guidance for newcomers.
 
 * The `clean-home` script provides an automated cleanup option during system
   shutdown or reboot. It removes temporary and history files—such as

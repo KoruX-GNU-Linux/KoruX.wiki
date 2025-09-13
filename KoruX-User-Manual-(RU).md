@@ -27,7 +27,7 @@ $ sudo make build
 - <strong>Эмулятор Терминала:</strong> ```xfce4-terminal```
 - <strong>Загрузчик:</strong> ```GRUB (grub-pc)```
 - <strong>Система Инициализации:</strong> ```systemd```
-- <strong>Основано на:</strong> ```Debian (Bookworm)```
+- <strong>Основано на:</strong> ```Debian 12 (Bookworm)```
 
 # Установка KoruX
 Установка операционной системы KoruX выполняется с помощью установщика Calamares. В live-режиме на рабочем столе есть значок (ярлык) установщика:

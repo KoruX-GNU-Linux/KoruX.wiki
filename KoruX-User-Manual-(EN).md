@@ -1,3 +1,9 @@
+# Screenshots
+
+Apologies for the resolution/scale — captured in QEMU, so there are black bars.
+
+...
+
 # KoruX Build
 
 I am using `live-build` version **20250505** in a sid environment.

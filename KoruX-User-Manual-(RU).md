@@ -2,7 +2,34 @@
 
 Извините за разрешение/масштаб — снято в QEMU, поэтому есть черные полосы.
 
-...
+## Установка
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/12ba5f50-ffe9-4e95-bf1a-a741bf490f10" width="400">
+  <img src="https://github.com/user-attachments/assets/4579c043-6133-4b7a-95ee-2e9cf994a8bc" width="400">
+  <img src="https://github.com/user-attachments/assets/3918d9a7-f751-4a58-8fb4-82b9edc34d49" width="400">
+</p>
+
+## Система
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2d94c8da-5184-4d23-a4e5-e86fd65594b6" width="400">
+  <img src="https://github.com/user-attachments/assets/6ec62edb-18a2-4003-b461-b28903057c21" width="400">
+  <img src="https://github.com/user-attachments/assets/6c11f201-77ea-4ed5-8a70-db3ee80da66f" width="400">
+  <img src="https://github.com/user-attachments/assets/164de09c-f4c4-4b5b-bb0e-17964cd2d7f2" width="400">
+</p>
+
+## Игры
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b3c0d83a-4fe0-4e6f-9200-f7bafe972d84" width="400">
+  <img src="https://github.com/user-attachments/assets/ec83d912-5c37-453b-add6-6cb31f883d12" width="400">
+  <img src="https://github.com/user-attachments/assets/760272b1-0a61-4501-b872-9e9be1999097" width="400">
+  <img src="https://github.com/user-attachments/assets/5153f270-860f-4305-ac40-61114beabfbd" width="400">
+  <img src="https://github.com/user-attachments/assets/edae8f0a-9d05-4625-9586-c1566f82a5e2" width="400">
+  <img src="https://github.com/user-attachments/assets/78e4171a-598a-4454-97d8-79a396ab03fe" width="400">
+  <img src="https://github.com/user-attachments/assets/d192227a-cb78-442e-8053-9e6c9037b5d9" width="400">
+</p>
 
 # Сборка KoruX
 

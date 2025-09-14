@@ -1,6 +1,6 @@
 # Screenshots
 
--> Apologies for the resolution/scale — captured in QEMU, so there are black bars.
+Apologies for the resolution/scale — captured in QEMU, so there are black bars.
 
 ## Installation
 
@@ -10,7 +10,7 @@
   <img src="https://github.com/user-attachments/assets/3918d9a7-f751-4a58-8fb4-82b9edc34d49" width="400">
 </p>
 
-## Start
+## System
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2d94c8da-5184-4d23-a4e5-e86fd65594b6" width="400">
@@ -21,7 +21,15 @@
 
 ## Games
 
-...
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b3c0d83a-4fe0-4e6f-9200-f7bafe972d84" width="400">
+  <img src="https://github.com/user-attachments/assets/ec83d912-5c37-453b-add6-6cb31f883d12" width="400">
+  <img src="https://github.com/user-attachments/assets/760272b1-0a61-4501-b872-9e9be1999097" width="400">
+  <img src="https://github.com/user-attachments/assets/5153f270-860f-4305-ac40-61114beabfbd" width="400">
+  <img src="https://github.com/user-attachments/assets/edae8f0a-9d05-4625-9586-c1566f82a5e2" width="400">
+  <img src="https://github.com/user-attachments/assets/78e4171a-598a-4454-97d8-79a396ab03fe" width="400">
+  <img src="https://github.com/user-attachments/assets/d192227a-cb78-442e-8053-9e6c9037b5d9" width="400">
+</p>
 
 # KoruX Build
 
@@ -58,7 +66,7 @@ Final file: `korux-live-0.01-amd64-xfce.iso`
 
 The KoruX operating system is installed using the Calamares installer. In live mode, there is an installer icon (shortcut) on the desktop:
 
-<img width="340" height="200" alt="calamares-with-korux" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
+<img width="340" height="200" src="https://github.com/user-attachments/assets/c56b0aa3-1344-401c-93d3-5c03da500b9b" />
 
 # Testing the KoruX environment
 
@@ -94,8 +102,8 @@ All tests passed.
   distribution.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" alt="grub-with-flupi" width="400">
-  <img src="https://github.com/user-attachments/assets/b9bd85c3-0375-46e1-918f-8f89750a82aa" alt="flupi" width="400">
+  <img src="https://github.com/user-attachments/assets/433aa424-d213-439d-b08a-99a6c6204d27" width="400">
+  <img src="https://github.com/user-attachments/assets/b9bd85c3-0375-46e1-918f-8f89750a82aa" width="400">
 </p>
 
 * The default GRUB configuration includes custom kernel parameters for

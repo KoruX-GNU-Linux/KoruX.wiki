@@ -1,12 +1,27 @@
 # Screenshots
 
-Apologies for the resolution/scale — captured in QEMU, so there are black bars.
+-> Apologies for the resolution/scale — captured in QEMU, so there are black bars.
+
+## Installation
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/12ba5f50-ffe9-4e95-bf1a-a741bf490f10" width="400">
   <img src="https://github.com/user-attachments/assets/4579c043-6133-4b7a-95ee-2e9cf994a8bc" width="400">
   <img src="https://github.com/user-attachments/assets/3918d9a7-f751-4a58-8fb4-82b9edc34d49" width="400">
 </p>
+
+## Start
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2d94c8da-5184-4d23-a4e5-e86fd65594b6" width="400">
+  <img src="https://github.com/user-attachments/assets/6ec62edb-18a2-4003-b461-b28903057c21" width="400">
+  <img src="https://github.com/user-attachments/assets/6c11f201-77ea-4ed5-8a70-db3ee80da66f" width="400">
+  <img src="https://github.com/user-attachments/assets/164de09c-f4c4-4b5b-bb0e-17964cd2d7f2" width="400">
+</p>
+
+## Games
+
+...
 
 # KoruX Build
 

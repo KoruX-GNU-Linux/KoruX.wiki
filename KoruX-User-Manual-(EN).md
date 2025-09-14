@@ -2,7 +2,11 @@
 
 Apologies for the resolution/scale — captured in QEMU, so there are black bars.
 
-...
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/12ba5f50-ffe9-4e95-bf1a-a741bf490f10" width="400">
+  <img src="https://github.com/user-attachments/assets/4579c043-6133-4b7a-95ee-2e9cf994a8bc" width="400">
+  <img src="https://github.com/user-attachments/assets/3918d9a7-f751-4a58-8fb4-82b9edc34d49" width="400">
+</p>
 
 # KoruX Build
 

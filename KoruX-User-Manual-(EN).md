@@ -84,7 +84,6 @@ All tests passed.
 
 * The `qa.service` starts at system boot and creates helpful files in the user’s
   home directory with recommendations for contributing to Debian’s development.
-  The files include both general advice and guidance for newcomers.
 
 * The `clean-home` script provides an automated cleanup option during system
   shutdown or reboot. It removes temporary and history files—such as
@@ -112,7 +111,7 @@ All tests passed.
   `deb-clean.sh` for cleaning up package files, tools for creating archives, and
   other useful utilities.
 
-* A highly minimalistic XFCE desktop setup with LightDM is provided, focused on
+* A highly minimalistic Xfce desktop setup with LightDM is provided, focused on
   efficiency and a clean workspace, with no desktop icons and extensive use of
   keyboard shortcuts for fast navigation. XFCE settings in `~/.config/xfce4` are
   tailored for streamlined terminal, keyboard, and window management, while
@@ -133,8 +132,8 @@ All tests passed.
   cryptographic standards, making it suitable for environments requiring GOST
   support alongside standard OpenSSL features.
 
-* Pre-configured installation scripts for classic games like Diablo, Heroes 3, and
-  the Quake series are available in `/opt/game-ports`. Users can easily install
+* Pre-configured installation scripts for classic games like Diablo 1-2, Heroes 3,
+  and the Quake series are available in `/opt/game-ports`. Users can easily install
   these games by running the provided `install.sh` script in each game’s directory,
   which handles secure downloading and setup automatically. This streamlines game
   installation and avoids the need for manual configuration.

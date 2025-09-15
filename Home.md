@@ -3,16 +3,16 @@
 </p>
 
 KoruX is a home operating system based on Debian 12 (Bookworm) for developers
-who also enjoy some play. It ships with a preconfigured, minimalist Xfce
-desktop, a curated set of development tools, and optional engines/installers for
-classic games (Diablo 1–2, Heroes 3, Quake 1–3), with game data added via simple
-scripts. Focused on essentials over bloat, KoruX pairs custom themes, targeted
-tweaks, and quick setup with minimal hardened defaults (Firefox, OpenSSL, PAM,
-sshd, sudoers, GRUB, and sysctl/ASLR) to deliver a practical yet enjoyable
-environment on modern 64‑bit PCs. It includes a themed GRUB bootloader (grub-pc)
-for BIOS systems, the Calamares installer with KoruX-specific settings, live and
-installed modes, and a preconfigured user environment (skel, themes, fonts,
-scripts).
+who also like to play. It ships with a preconfigured, minimalist Xfce desktop, a
+curated set of development tools, and optional open-source engines/installers
+for classic games (Diablo 1–2, Heroes 3, Quake 1–3), with game data that can be
+added via simple scripts. Focused on essentials over bloat, KoruX pairs custom
+themes, targeted tweaks, and quick setup with a minimal set of hardened defaults
+(Firefox, OpenSSL, PAM, sshd, sudoers, GRUB, sysctl/ASLR) to deliver a practical
+yet enjoyable environment on modern 64-bit PCs. It includes a themed GRUB
+bootloader (grub-pc) for BIOS/Legacy systems, the Calamares installer with
+KoruX-specific settings, live and installed modes, and a preconfigured user
+environment (skel, themes, fonts, scripts).
 
 See README.md on https://github.com/KoruX-GNU-Linux for details.
 

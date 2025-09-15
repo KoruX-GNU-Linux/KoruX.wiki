@@ -166,7 +166,7 @@ All tests passed.
   support alongside standard OpenSSL features.
 
 * Preconfigured installation scripts for classic games—Diablo 1-2, Heroes 3, and
-  the Quake series—are available in `/opt/game-ports`. Users can install these
+  the Quake series—are available in `/opt/game-scripts`. Users can install these
   games by running the provided `install.sh` in each game’s directory; the scripts
   handle automated downloading and setup, streamlining installation and avoiding
   manual configuration.

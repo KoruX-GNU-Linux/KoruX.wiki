@@ -165,11 +165,11 @@ All tests passed.
   cryptographic standards, making it suitable for environments requiring GOST
   support alongside standard OpenSSL features.
 
-* Pre-configured installation scripts for classic games like Diablo 1-2, Heroes 3,
-  and the Quake series are available in `/opt/game-ports`. Users can easily install
-  these games by running the provided `install.sh` script in each game’s directory,
-  which handles secure downloading and setup automatically. This streamlines game
-  installation and avoids the need for manual configuration.
+* Preconfigured installation scripts for classic games—Diablo 1-2, Heroes 3, and
+  the Quake series—are available in `/opt/game-ports`. Users can install these
+  games by running the provided `install.sh` in each game’s directory; the scripts
+  handle automated downloading and setup, streamlining installation and avoiding
+  manual configuration.
 
 * By default, popularity-contest is enabled (`PARTICIPATE="yes"` in
   `/etc/popularity-contest.conf`) — an anonymous collection of statistics about

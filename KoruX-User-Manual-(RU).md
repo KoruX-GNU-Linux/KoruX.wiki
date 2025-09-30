@@ -81,6 +81,8 @@ All tests passed.
 
 # Особенности KoruX
 
+* Соблюдены рекомендации ФСТЭК (без формальной сертификации).
+
 * Все необходимые пакеты предустановлены через
   [pkgs.list.chroot](https://github.com/KoruX-GNU-Linux/KoruX/blob/master/config/package-lists/pkgs.list.chroot),
   включая инструменты для разработки, администрирования системы, мультимедиа,

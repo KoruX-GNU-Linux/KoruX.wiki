@@ -98,7 +98,7 @@ All tests passed.
 
 * GRUB bootloader comes with a custom configuration, offering a visually
   recognizable and user-friendly startup experience. In some places, you might
-  notice a cat — this is a reference to my pet, Flupi, who helped me develop this
+  notice a cat — this is a reference to my pet, Flupi, who helped me built this
   distribution.
 
 <p align="center">
